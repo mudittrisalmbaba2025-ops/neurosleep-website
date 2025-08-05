@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NeuroSleep Headband – Product Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', Arial, sans-serif;
+      background: linear-gradient(120deg, #3485fe 0%, #2fd7ff 100%);
+      color: #fff;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 8vw;
+      background: transparent;
+    }
+    .navbar a {
+      color: #fff;
+      margin-left: 2rem;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+    .navbar a:hover {
+      color: #222;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 0.03em;
+    }
+    .main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6vw 8vw 2vw;
+    }
+    .main-content {
+      flex: 1;
+      max-width: 500px;
+      margin-right: 4vw;
+    }
+    .main-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.7rem;
+      font-weight: bold;
+      color: #fff;
+    }
+    .main-content p {
+      font-size: 1.1rem;
+      color: #e0e8ef;
+      margin-bottom: 2rem;
+    }
+    .cta-btn, .preorder-btn {
+      padding: 1rem 2.5rem;
+      background: #193bff;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin-right: 1em;
+      box-shadow: 0 5px 32px rgba(25,59,255,.08);
+      transition: background 0.25s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .cta-btn:hover, .preorder-btn:hover {
+      background: #00bfff;
+      color: #222;
+    }
+    .main-image {
+      flex: 1;
+      text-align: right;
+    }
+    .main-image img {
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+      background: #fff;
+      padding: 24px;
+    }
+    section {
+      padding: 6vw 8vw 2vw;
+      background: rgba(0,0,0,0.05);
+      border-radius: 24px;
+      margin: 2vw 8vw;
+    }
+    h2 {
+      color: #fff;
+      font-size: 2rem;
+      margin-bottom: 1.4rem;
+    }
+    ul, ol {
+      font-size: 1.13rem;
+      color: #e0e8ef;
+      line-height: 1.7;
+      padding-left: 1.3em;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(5,85,255,0.1);
+      margin: 2rem 0;
+      color: #f3f8ff;
+    }
+    th, td {
+      padding: 1rem 0.7rem;
+      border-bottom: 1px solid #26b1fd;
+      text-align: left;
+      color: #fff;
+    }
+    th {
+      background: #193bff;
+      color: #fff;
+      font-weight: 600;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      max-width: 420px;
+      margin-top: 1rem;
+    }
+    .contact-form input, .contact-form textarea {
+      margin-bottom: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 6px;
+      border: none;
+      font-size: 1.07rem;
+    }
+    .contact-form button {
+      padding: 1rem;
+      border-radius: 8px;
+      border: none;
+      background: #00bfff;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    @media (max-width: 900px) {
+      .main { flex-direction: column; text-align: center;}
+      .main-content { margin-bottom: 3vw; margin-right: 0;}
+      .main-image img { max-width: 80vw;}
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">NeuroSleep</div>
+    <div>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <section class="main">
+    <div class="main-content">
+      <h1>The best headband for restorative sleep</h1>
+      <p>
+        NeuroSleep Headband blends neuroscience, AI, and wearable tech to combat sleep deprivation. Designed for comfort and results, it delivers personalized soundscapes and real-time sleep analysis—intelligently and effortlessly.
+      </p>
+      <a href="#contact" class="cta-btn">Discover Now</a>
+      <a href="#preorder" class="preorder-btn">Pre-Order</a>
+    </div>
+    <div class="main-image">
+      <img src="https://cdn.shopify.com/s/files/1/0766/3543/9378/files/DO_NOT_DISTURB_LF.png?v=1717103209" alt="NeuroSleep Headband">
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Features</h2>
+    <ul>
+      <li><strong>Bone Conduction Audio:</strong> Personalized soundscapes delivered directly for undisturbed sleep.</li>
+      <li><strong>Real-Time EEG Data:</strong> Tracks brain waves, sleep cycles, and disturbances.</li>
+      <li><strong>Adaptive Audio:</strong> Sounds adjust dynamically based on your sleep state.</li>
+      <li><strong>Sleep Coaching App:</strong> AI-driven tips, stats, and progress to help you optimize your nights.</li>
+      <li><strong>Comfort Design:</strong> Lightweight, flexible, and built for all-night wear.</li>
+      <li><strong>Drug-Free:</strong> Purely technological approach to improving sleep quality.</li>
+      <li><strong>Regulatory-Grade Accuracy:</strong> Engineered for clinical reliability and continuous improvement.</li>
+    </ul>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <table>
+      <tr>
+        <th>Plan</th>
+        <th>Includes</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Device Only</td>
+        <td>NeuroSleep Headband<br>Basic App Access</td>
+        <td>INR 14,990</td>
+      </tr>
+      <tr>
+        <td>Annual App Subscription</td>
+        <td>All insights, Sleep Coaching, Adaptive Audio</td>
+        <td>INR 1,499/year</td>
+      </tr>
+      <tr>
+        <td>B2B/Corporate</td>
+        <td>Bulk orders, personalized solutions, analytics dashboard</td>
+        <td>Custom Quote</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="preorder">
+    <h2>Pre-Order NeuroSleep Headband</h2>
+    <p style="color:#e0e8ef;">
+      Secure your NeuroSleep Headband ahead of launch.<br>
+      Fill in your details below, and we’ll notify you with exclusive pre-order offers and updates!
+    </p>
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <button type="submit">Submit Pre-Order Interest</button>
+    </form>
+    <p style="margin-top:1rem; color:#e0e8ef;">Questions? Email us at <strong>hello@neurosync.co</strong></p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p style="margin-top:1rem; color:#e0e8ef;">Or email us at <strong>hello@neurosync.co</strong><br>Follow us on social media for updates!</p>
+  </section>
+</body>
+</html>
